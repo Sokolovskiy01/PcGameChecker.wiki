@@ -11,4 +11,4 @@ To wpadajcie na tą aplikację, jest mega pomocnicza dla osób które chcą wied
 # Technologii w językach 
  C# OpenCL.NET, System Management.NET, Custom Controls
 
-Składnia grupy : Dmytro Sokolovskyi, Vladyslav Zagurskiy, Vladyslav Kvoka
+Składnia grupy : _Dmytro Sokolovskyi, Vladyslav Zagurskiy, Vladyslav Kvoka_
